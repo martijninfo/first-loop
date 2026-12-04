@@ -1,4 +1,4 @@
-# first-loop 👋
+# first-loop
 
 Welcome! This is my training repo for the IXFD GitHub masterclass.
 
